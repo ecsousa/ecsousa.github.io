@@ -26,3 +26,5 @@ em.com.br##header.edm-header-small
 em.com.br##div.publicidade-in-image
 
 foxnews.com##div.pre-content
+
+phonearena.com##a.read-next-button
