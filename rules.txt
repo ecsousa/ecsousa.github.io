@@ -15,6 +15,12 @@ globo.com,techtudo.com.br##section.ad-container
 globo.com,techtudo.com.br##banner-ad
 globo.com,techtudo.com.br##.block--advertising
 globo.com,techtudo.com.br##.bottom-bar__tab
+globo.com,techtudo.com.br##div.tp-container-inner
+globo.com,techtudo.com.br##nav.bottom-bar-navigation
+globo.com,techtudo.com.br##banner-ad-fn[class_name*="ad"]
+globo.com,techtudo.com.br##div.ad-position-franja
+globo.com,techtudo.com.br##div.section_ad
+globo.com,techtudo.com.br##div.ad-d2c
 
 em.com.br##div.rasgado
 em.com.br##article:has(div#em-publicidade-retangulo-1):remove()
