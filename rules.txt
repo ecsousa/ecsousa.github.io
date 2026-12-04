@@ -22,6 +22,20 @@ globo.com,techtudo.com.br##div.ad-position-franja
 globo.com,techtudo.com.br##div.section_ad
 globo.com,techtudo.com.br##div.ad-d2c
 
+globo.com,techtudo.com.br##div.ad-d2c
+globo.com,techtudo.com.br##div.barreiraJornada
+
+globo.com,techtudo.com.br##div.mobiliarioNaoBarreira
+
+! Restore page scrolling by overriding inline overflow and touch-action locks
+globo.com,techtudo.com.br##html, body:style(overflow: auto !important; touch-action: auto !important;)
+
+! Remove the paywall overlay and uncrop the full article body
+globo.com,techtudo.com.br###paywall-desktop:remove()
+globo.com,techtudo.com.br###mc-article-body:style(height: auto !important; max-height: none !important; overflow: visible !important;)
+globo.com,techtudo.com.br###mc-article-body .cropped-block
+globo.com,techtudo.com.br###mc-article-body .cropped-block > *:style(position: static !important; visibility: visible !important; height: auto !important; overflow: visible !important;)
+
 em.com.br##div.rasgado
 em.com.br##article:has(div#em-publicidade-retangulo-1):remove()
 em.com.br##div.edm-most-read
@@ -34,3 +48,5 @@ em.com.br##div.publicidade-in-image
 foxnews.com##div.pre-content
 
 phonearena.com##a.read-next-button
+
+gov.br##div#vlibras-access-wrapper
